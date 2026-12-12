@@ -101,6 +101,8 @@ export type ActionName =
   | "changeFontFamily"
   | "changeTextAlign"
   | "changeVerticalAlign"
+  | "toggleBulletList"
+  | "toggleChecklist"
   | "toggleFullScreen"
   | "toggleShortcuts"
   | "group"
